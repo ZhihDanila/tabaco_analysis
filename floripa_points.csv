@@ -1,0 +1,372 @@
+﻿id;name;type;priority;street;suburb;lat;lon;sells_cigarettes
+way/415814263;Angeloni;supermarket;A;Avenida Governador Irineu Bornhausen;Agronômica;-27.5750505;-48.5273194;to verify
+node/14382345391;Angeloni;supermarket;A;;;-27.5574456;-48.5018787;to verify
+way/516675900;Angeloni Centro;supermarket;A;Rua Esteves Júnior;Centro;-27.5923757;-48.5533689;to verify
+way/250022730;Angeloni Jurerê;supermarket;A;Avenida das Raias;;-27.4444604;-48.5019638;to verify
+way/72944850;Angeloni Santa Mônica;supermarket;A;Rua Nirberto Haase;Santa Mônica;-27.5916756;-48.5132913;to verify
+way/119501440;Angeloni Supermercado;supermarket;A;Avenida Governador Ivo Silveira;Capoeiras;-27.6009351;-48.596581;to verify
+node/12730052101;Angeloni Trindade;supermarket;A;Rua Professor Simão José Hess;;-27.596807;-48.5194536;to verify
+way/147124675;Atacadão;supermarket;A;Avenida Juscelino Kubitschek de Oliveira;;-27.5959686;-48.5806489;to verify
+way/183788659;Atacadão;supermarket;A;Rua Paralela Novo Horizonte;Capoeiras;-27.5951798;-48.5998129;to verify
+way/129339075;Bistek Supermercado;supermarket;A;Rua João Câncio Jacques;;-27.6220739;-48.5256335;to verify
+way/172026037;Bistek Supermercado;supermarket;A;Rodovia  Francisco Thomaz dos Santos;;-27.7152781;-48.5096224;to verify
+way/211027396;Bistek Supermercado;supermarket;A;Rua da Timbaúba;Monte Verde;-27.5565119;-48.4964586;to verify
+way/1547712266;Bistek Supermercados;supermarket;A;Avenida Patrício Caldeira de Andrada;Abraão;-27.6044375;-48.5926333;to verify
+node/3969063825;Carrefour;supermarket;A;;;-27.5898351;-48.5152575;to verify
+way/657732800;Forte;supermarket;A;Rua Leonel Pereira (Nelito);;-27.4211107;-48.4328476;to verify
+way/661611520;Forte Supermercados;supermarket;A;;;-27.3968486;-48.4267313;to verify
+way/1573691755;Hiper Bom;supermarket;A;;;-27.6032699;-48.4763456;to verify
+way/194798144;Hiper Select;supermarket;A;Rua Francisco Vieira;Morro das Pedras;-27.7057245;-48.5031552;to verify
+node/4597246389;Hiper Select;supermarket;A;Avenida Pequeno Príncipe;Campeche;-27.6817449;-48.493465;to verify
+node/6482159485;Hiper Select;supermarket;A;;;-27.6632841;-48.48053;to verify
+way/683579464;Hiper Select Supermercados;supermarket;A;Rodovia Doutor Antônio Luiz Moura Gonzaga;Rio Tavares;-27.6550472;-48.4816481;to verify
+way/241778152;HiperBom;supermarket;A;;;-27.6153012;-48.4847672;to verify
+way/688477872;HiperBom;supermarket;A;Rua Deodoro;;-27.5953761;-48.5513232;to verify
+way/637837311;Hippo;supermarket;A;Rua Almirante Lamego;Centro;-27.5898182;-48.5606139;to verify
+way/166156424;Hippo Loja Alvim;supermarket;A;Rua Almirante Alvim;;-27.5900719;-48.5463832;to verify
+way/295704363;Hippo Supermercado;supermarket;A;Rua Desembargador Pedro Silva;;-27.6131662;-48.585683;to verify
+node/6520228285;Imperatriz;supermarket;A;Rua Lauro Linhares;Trindade;-27.596331;-48.5211333;to verify
+node/13126330681;Imperatriz;supermarket;A;Rua General Liberato Bittencourt;;-27.5840554;-48.5838925;to verify
+node/13345305602;Imperatriz;supermarket;A;;;-27.6741998;-48.5464305;to verify
+node/4869778214;Imperatriz Gourmet;supermarket;A;;;-27.5851323;-48.5450788;to verify
+node/5207004132;Imperatriz Gourmet;supermarket;A;Avenida Professor Othon Gama d'Eça;Centro;-27.5889864;-48.5517356;to verify
+way/99776065;Imperatriz Supermercados;supermarket;A;Rua João Pio Duarte Silva;;-27.6005109;-48.5020243;to verify
+way/281734369;Imperatriz Supermercados;supermarket;A;Rua Manoel Severino de Oliveira;;-27.6045165;-48.4670122;to verify
+way/203429579;Supermercado Angeloni;supermarket;A;Rodovia Armando Calil Bulos;Ingleses do Rio Vermelho;-27.4368128;-48.3983427;to verify
+way/154023336;Supermercado Imperatriz;supermarket;A;Avenida Mauro Ramos;Centro;-27.5928089;-48.5428839;to verify
+way/255318505;Supermercado Imperatriz;supermarket;A;Rodovia Jornalista Maurício Sirotsky Sobrinho;Jurerê;-27.4458143;-48.4878496;to verify
+node/11124051551;Supermercado Imperatriz;supermarket;A;Rua João Motta Espezim;Saco dos Limões;-27.6078765;-48.5346678;to verify
+way/247525570;Supermercados Imperatriz;supermarket;A;Avenida das Nações;;-27.4327852;-48.4576749;to verify
+way/517714451;Supermercados Imperatriz;supermarket;A;;;-27.6044259;-48.5771409;to verify
+node/9083055853;Arena Conveniência e Tabacaria;tobacco;A;;;-27.6122248;-48.5821062;to verify
+node/12009924614;Gatô Tabacos & Bebidas;tobacco;A;Rua Professor Milton Sullivan;Carvoeira;-27.6036182;-48.5287415;to verify
+node/9026889948;Tabacaria Aguiar;tobacco;A;;;-27.5970652;-48.5528351;to verify
+node/4862426803;Tabacaria Borges;tobacco;A;Avenida Prefeito Osmar Cunha;;-27.5936177;-48.551006;to verify
+node/11989060070;Tabacaria Central;tobacco;A;;;-27.5983998;-48.5501991;to verify
+node/1027430240;Armazém da Nina;bakery;B;Rua João Pio Duarte Silva;Córrego Grande;-27.6003509;-48.5154627;to verify
+way/654253112;Cantinho Doce;bakery;B;;;-27.5996218;-48.5807939;to verify
+node/9082570463;Capela do Pão;bakery;B;;;-27.6029683;-48.5825756;to verify
+node/13273778042;Crunch Mama | Padaria Artesanal & Pizzaria;bakery;B;;;-27.6018981;-48.5042568;to verify
+node/5107249321;Doce Gula;bakery;B;;;-27.5753816;-48.4252004;to verify
+node/2446084720;Dupão;bakery;B;;;-27.6602657;-48.4930202;to verify
+node/4870295121;El Cid;bakery;B;;;-27.6312632;-48.5235011;to verify
+node/6984717724;Estrela;bakery;B;;;-27.4412835;-48.4021792;to verify
+way/415304509;Família Lorenzi;bakery;B;Rua Rui Barbosa;;-27.5754838;-48.5401423;to verify
+node/2302383973;Floripão;bakery;B;;;-27.633854;-48.4715876;to verify
+node/2853835569;Floripão Padaria & Café;bakery;B;Avenida Afonso Delambert Neto;Lagoa da Conceição;-27.603629;-48.4699802;to verify
+node/6373367473;Foguinho;bakery;B;;;-27.5969063;-48.5485956;to verify
+node/3225763285;Livia Panificadora;bakery;B;Estrada Cristóvão Machado de Campos;;-27.4571004;-48.4505224;to verify
+node/2610555885;Lucila;bakery;B;;;-27.4396827;-48.4867784;to verify
+node/7914955938;NEMA Floripa;bakery;B;;;-27.5791243;-48.5100431;to verify
+node/9068184908;O Padeiro de Sevilha;bakery;B;;;-27.539436;-48.5058216;to verify
+way/656244229;O padeiro de Sevilha;bakery;B;Rua Esteves Júnior;;-27.5925641;-48.5525967;to verify
+node/13966616441;Padaria Argentina;bakery;B;;;-27.6035744;-48.5254687;to verify
+way/616123670;Padaria Dona Rosa;bakery;B;Rua Waldemar Ouriques;Coloninha;-27.5912549;-48.5925745;to verify
+node/14195606418;Padaria DulceFloripa;bakery;B;Rua Leonel Pereira (Nelito);Cachoeira do Bom Jesus;-27.4243855;-48.427491;to verify
+node/2632598099;Padaria Dupão;bakery;B;;;-27.6648449;-48.4786473;to verify
+node/12980193230;Padaria Engelke;bakery;B;;;-27.6567388;-48.4836262;to verify
+node/6388312798;Padaria Engenho dos Pães;bakery;B;;;-27.7065592;-48.5085859;to verify
+node/5231406421;Padaria Família Müller;bakery;B;;;-27.6120526;-48.582333;to verify
+node/10106632414;Padaria Moreira;bakery;B;;;-27.7060388;-48.505851;to verify
+node/14026849707;Padaria Passarinho;bakery;B;Rua José Olímpio da Silva;;-27.6945662;-48.5509019;to verify
+node/14026919054;Padaria Sabor da Ilha;bakery;B;Rua José Correia (Juca);;-27.6908334;-48.5553406;to verify
+node/4234193089;Padaria Sabor e Pão;bakery;B;Rua Duarte Schutel;;-27.5910239;-48.558176;to verify
+node/9026889953;Padaria São Francisco de Assi;bakery;B;;;-27.596973;-48.5529794;to verify
+way/662136842;Padaria e Confeitaria Dois Amigos;bakery;B;;;-27.6617375;-48.500337;to verify
+way/643949868;Padaria e Confeitaria Mangutti;bakery;B;Rua José Daux;Canasvieiras;-27.4346568;-48.4613193;to verify
+node/13119864146;Padaria e Confeitaria São Jorge;bakery;B;Rodovia João Gualberto Soares;;-27.4841153;-48.4204752;to verify
+way/1218102294;Padaria, Confeitaria e Restaurante Familia Machado;bakery;B;Rodovia Francisco Magno Vieira;;-27.6902205;-48.5098715;to verify
+node/2163911691;Panificadora Beija Flor;bakery;B;;;-27.6678521;-48.5315005;to verify
+way/198243785;Panificadora Bom Jesus;bakery;B;;;-27.7035945;-48.5343503;to verify
+node/9025711017;Panificadora Requinte's;bakery;B;;;-27.5911104;-48.5886911;to verify
+way/572173016;Panificadora Santa Isabel;bakery;B;;;-27.5837555;-48.4996954;to verify
+way/285716165;Panificadora William;bakery;B;Estrada Intendente Antônio Damasco;;-27.5042572;-48.4910756;to verify
+way/337091658;Panificadora e Restaurante Bela Ilha;bakery;B;Rua Deputado Antônio Edu Vieira;;-27.6042826;-48.5167233;to verify
+way/414285152;Panificadora e confeitaria Megapan;bakery;B;Rua Afonso Pena;;-27.5878022;-48.5815049;to verify
+node/6444212412;Paris;bakery;B;;;-27.6101541;-48.4418558;to verify
+node/3160433187;Pizzaria Pedra Branca;bakery;B;;;-27.4514441;-48.4520748;to verify
+node/5075392923;Pães e Papos;bakery;B;;;-27.6648417;-48.4785228;to verify
+node/5929780880;Pão Real;bakery;B;Rua Santos Saraiva;;-27.5961916;-48.5923601;to verify
+way/1448677721;Pão São Jorge;bakery;B;Rua Eduardo Gonçalves d'Ávila;Itacorubi;-27.5886916;-48.5016758;to verify
+node/1751611972;Pão da Vida;bakery;B;;;-27.4379058;-48.4091581;to verify
+way/678810574;Pão e Sonhos;bakery;B;;;-27.5886113;-48.5767677;to verify
+node/8436208578;Pão à Mão;bakery;B;;;-27.5905236;-48.5102861;to verify
+node/4377158139;Rainha do Pão de Queijo;bakery;B;Rua Lauro Linhares;;-27.5876184;-48.5237595;to verify
+way/134281600;Recanto dos Pães;bakery;B;;;-27.6829628;-48.4912535;to verify
+way/135931102;Santíssima Gula;bakery;B;Avenida Mauro Ramos;;-27.6007338;-48.545636;to verify
+way/402795997;Vó Flor;bakery;B;;;-27.5941751;-48.4930325;to verify
+node/1666280633;Vó Zulma;bakery;B;;;-27.6082178;-48.5931853;to verify
+node/11721634774;Alecrim Produtos Naturais e Orgânicos;convenience;B;;;-27.5792997;-48.5055627;to verify
+node/9026889886;Amazônia Nativa;convenience;B;;;-27.597073;-48.552916;to verify
+way/1427763837;AmericanOil;convenience;B;;;-27.5839139;-48.5811279;to verify
+node/1758754586;Ana Paula;convenience;B;;;-27.6011048;-48.5051616;to verify
+node/13185084403;Armazem Fernanda;convenience;B;Rua João Januário da Silva;;-27.4983438;-48.4606058;to verify
+node/7914955936;Armazém 3;convenience;B;Rua Acelon Pacheco da Costa;Itacorubi;-27.5792836;-48.5100793;to verify
+node/1632922375;Armazém Mercado Express;convenience;B;Rua Lauro Linhares;;-27.5883615;-48.5229684;to verify
+node/5108005024;Armazém da Ilha;convenience;B;;;-27.5760282;-48.4307657;to verify
+node/2986706246;Bar e Armazém Dutra;convenience;B;;;-27.7105196;-48.5599416;to verify
+node/1690408097;Biazoli;convenience;B;;;-27.6318904;-48.5234772;to verify
+node/13175374654;Bom Preço;convenience;B;Rua Altamiro Barcelos Dutra;Barra da Lagoa;-27.5794058;-48.4333706;to verify
+way/570387375;Cantinho Natural;convenience;B;;;-27.6058012;-48.4824605;to verify
+node/5111804423;Conveniência da Lagoa;convenience;B;Avenida das Rendeiras;Lagoa da Conceição;-27.6074289;-48.4602384;to verify
+node/11089267184;Deck 22;convenience;B;Rua Madre Maria Villac;Canasvieiras;-27.428561;-48.4588408;to verify
+way/208077037;Dimarco's;convenience;B;;;-27.6995845;-48.5508809;to verify
+node/9026889818;Empório Mania da Ilha;convenience;B;;;-27.5973826;-48.5531204;to verify
+node/13957845983;Entrepostos;convenience;B;Rodovia José Carlos Daux;;-27.4456769;-48.457061;to verify
+way/131653693;Espaço Mais Saúde;convenience;B;Rua Capitão Romualdo de Barros;Carvoeira;-27.6032865;-48.5270856;to verify
+node/1549919060;Flor do Grão;convenience;B;;;-27.682043;-48.4923618;to verify
+node/1603358398;Galego;convenience;B;Rua Santos Saraiva;;-27.5966193;-48.5839035;to verify
+node/9026889885;Grãos da Ilha;convenience;B;;;-27.5970861;-48.5528919;to verify
+way/198243784;Guga Express;convenience;B;Rodovia Baldicero Filomeno;;-27.7035261;-48.5334526;to verify
+way/690903045;Guga Express;convenience;B;Avenida Hercílio Luz;;-27.5987473;-48.5477166;to verify
+node/9026889874;Hari Mercado Oriental;convenience;B;;;-27.5971225;-48.5528981;to verify
+node/6147355748;Júnior;convenience;B;Rua Felipe Neves;;-27.5861002;-48.5908501;to verify
+way/729075662;Kitanda 405;convenience;B;;;-27.6752779;-48.5080179;to verify
+way/172740271;MMS;convenience;B;;;-27.6523953;-48.4790297;to verify
+node/5054268919;Magazzino di Massa;convenience;B;;;-27.6027393;-48.5759979;to verify
+way/317828916;Manhattan 44;convenience;B;Rua Desembargador Vítor Lima;;-27.5970895;-48.524045;to verify
+node/9102478510;Mercadinho do João;convenience;B;;;-27.5964048;-48.545083;to verify
+node/2397778912;Mercadinho do Seu Estevan;convenience;B;;;-27.6902556;-48.5104003;to verify
+node/13960822424;Mercado & Bazar Ponta das Compras;convenience;B;Avenida Luiz Boiteux Piazza;;-27.399601;-48.4277404;to verify
+node/13175416066;Mercado 3 Irmãos;convenience;B;Rua Altamiro Barcelos Dutra;Barra da Lagoa;-27.5798051;-48.4337473;to verify
+node/5111804426;Mercado 4 Estações;convenience;B;Rua Altamiro Barcelos Dutra;Barra da Lagoa;-27.5783269;-48.4329093;to verify
+way/172740272;Mercado Aldeia;convenience;B;;;-27.6336389;-48.4713108;to verify
+way/232189814;Mercado Alternativo;convenience;B;Rua Lauro Linhares;;-27.5864006;-48.5246945;to verify
+node/3205345188;Mercado Bone;convenience;B;;;-27.4508835;-48.4515789;to verify
+way/616400933;Mercado Capoeiras;convenience;B;Rua Waldemar Ouriques;;-27.5961658;-48.5932588;to verify
+way/131653695;Mercado Carvoeira;convenience;B;Rua Capitão Romualdo de Barros;Carvoeira;-27.6030683;-48.5274101;to verify
+node/2973842627;Mercado Castanheiras;convenience;B;;;-27.6947147;-48.4994918;to verify
+node/14026849715;Mercado Dega;convenience;B;Rua José Olímpio da Silva;;-27.6937815;-48.5504358;to verify
+way/493942988;Mercado Fernandes;convenience;B;;;-27.5978682;-48.542765;to verify
+node/1749056017;Mercado Frei Caneca;convenience;B;;;-27.5758959;-48.5412626;to verify
+way/230974082;Mercado Gilmar 2;convenience;B;Rodovia Baldicero Filomeno;Ribeirão da Ilha;-27.7670749;-48.5730755;to verify
+node/5107214524;Mercado Harmonia;convenience;B;;;-27.5736569;-48.4263732;to verify
+node/2163911692;Mercado Ideal;convenience;B;;;-27.6679791;-48.5318371;to verify
+node/4232949591;Mercado Ilha Bela;convenience;B;Estrada Isid Dutra;;-27.4940789;-48.5239871;to verify
+way/620912614;Mercado Itacorubi;convenience;B;;;-27.5792699;-48.5043376;to verify
+node/3900744526;Mercado Migma;convenience;B;;;-27.6080821;-48.5228488;to verify
+way/232079615;Mercado Nina;convenience;B;;;-27.6931062;-48.4988757;to verify
+node/13104782366;Mercado Ponto Certo;convenience;B;Rua General Vieira da Rosa;;-27.5953835;-48.532536;to verify
+node/2397778913;Mercado RP;convenience;B;;;-27.690763;-48.5100171;to verify
+way/560757150;Mercado Sak's;convenience;B;Rodovia Virgílio Várzea;Saco Grande;-27.5510777;-48.4958106;to verify
+node/5108005022;Mercado Silva;convenience;B;;;-27.5752351;-48.4245318;to verify
+node/5107249322;Mercado Sol II;convenience;B;;;-27.575756;-48.4243355;to verify
+way/599955866;Mercado Taviana;convenience;B;Rua Desembargador Pedro Silva;;-27.6128871;-48.5834992;to verify
+node/4204833490;Mercado União;convenience;B;Rua Lauro Linhares;Trindade;-27.5825384;-48.5260985;to verify
+way/1037000712;Mercado Vitória;convenience;B;Rua Conselheiro Mafra;;-27.5950819;-48.5567635;to verify
+way/524155138;Mercado da Família;convenience;B;Rodovia Amaro Antônio Vieira;Itacorubi;-27.5843792;-48.4986543;to verify
+node/2758195102;Mercado da Hora;convenience;B;;;-27.6970733;-48.5111397;to verify
+node/5107246222;Mercado e Açougue Santana;convenience;B;;;-27.5752023;-48.4252233;to verify
+node/13196886482;Mercearia Onofre;convenience;B;Rodovia Francisco Thomaz dos Santos;;-27.7570903;-48.5099376;to verify
+node/1460258476;Mercearia Pereira;convenience;B;Rua Santos Saraiva;;-27.5978741;-48.5875357;to verify
+way/560765892;Mercearia Sol Nascente;convenience;B;;;-27.5509678;-48.4919723;to verify
+way/560765418;Mercearia Souza de Jesus;convenience;B;;;-27.5507863;-48.4918441;to verify
+way/129582940;Mercearia Valdemar;convenience;B;Rodovia Francisco Magno Vieira;Rio Tavares;-27.6677744;-48.5037481;to verify
+node/13957846753;Mercearia das Goiabas;convenience;B;Rua das Goiabas;;-27.450884;-48.4601913;to verify
+way/271759160;Mini Mercado EAIEL;convenience;B;;;-27.7801097;-48.5072179;to verify
+node/8262174335;Mini Mercado Família;convenience;B;Rua Duarte Schutel;;-27.5909594;-48.5581796;to verify
+node/5105818924;Mini Mercado Oeste;convenience;B;;;-27.5753292;-48.4233008;to verify
+node/4848493364;Mini Mercado Pôr do Sol;convenience;B;;;-27.5963364;-48.5435109;to verify
+node/1681023440;Mini Mercado Ramos;convenience;B;;;-27.5760149;-48.4301014;to verify
+node/2352520833;Mini Mercado Villa Mariana;convenience;B;;;-27.575195;-48.5098692;to verify
+way/208077039;Mini-Mercado Vapt-Vupt;convenience;B;Rodovia Baldicero Filomeno;Ribeirão da Ilha;-27.7041987;-48.5558532;to verify
+way/313433232;Minimercado Franpris;convenience;B;Rua Visconde de Ouro Preto;;-27.5935857;-48.5474816;to verify
+node/1723070979;Minimercado Jordoni;convenience;B;;;-27.6426604;-48.5220824;to verify
+way/552304576;Minimercado Maranata;convenience;B;;;-27.4442376;-48.3874335;to verify
+node/6512302933;Padaria Buenos;convenience;B;;;-27.5937621;-48.5562833;to verify
+node/6388254785;Panificadora e Mercado Peixoto;convenience;B;;;-27.7070718;-48.5188119;to verify
+node/2461093311;Ponto da Carne;convenience;B;;;-27.4446566;-48.4091381;to verify
+way/132666488;Ponto10;convenience;B;;;-27.6902897;-48.4857165;to verify
+node/1411725529;Rangel;convenience;B;;;-27.6701197;-48.5050874;to verify
+way/1066791329;Red Conveniência;convenience;B;;;-27.6981816;-48.5485829;to verify
+node/3158809836;Robel;convenience;B;;;-27.4510913;-48.4528205;to verify
+node/11116181015;Rodrigo;convenience;B;;;-27.633209;-48.4716573;to verify
+node/9082570470;SC Mini Mercado;convenience;B;;;-27.5995562;-48.5799833;to verify
+way/198006761;Sagáz;convenience;B;;;-27.6019638;-48.4754815;to verify
+node/13238025973;SpotMarkt;convenience;B;Rua João Pio Duarte Silva;Córrego Grande;-27.6009045;-48.5019309;to verify
+node/5107214525;Super Mara;convenience;B;;;-27.5748686;-48.4251554;to verify
+node/13463779200;Supermercado Bom;convenience;B;;;-27.4802182;-48.4115041;to verify
+node/9611959951;Supermercado Serra e Mar;convenience;B;Rua Leonel Pereira (Nelito);Cachoeira do Bom Jesus;-27.4266294;-48.4243548;to verify
+way/132729921;American Oil;fuel;B;Rua Prefeito Dib Cherem;Capoeiras;-27.5967661;-48.593347;to verify
+way/1427763836;American Oil;fuel;B;Rua Coronel Pedro Demoro;Estreito;-27.5840468;-48.5812075;to verify
+way/130742792;Auto Posto Costeira;fuel;B;;;-27.6306324;-48.5237302;to verify
+way/219912725;Auto Posto da Vovó;fuel;B;;;-27.593215;-48.521174;to verify
+way/215500517;BR;fuel;B;Rua Padre Lourenço Rodrigues de Andrade;;-27.5028591;-48.5153529;to verify
+way/1487741731;Beach Posto;fuel;B;Avenida Luiz Boiteux Piazza;;-27.425797;-48.4400375;to verify
+way/220408267;Ipiranga;fuel;B;Rodovia José Carlos Daux;;-27.4894796;-48.5014205;to verify
+way/1427816223;Ipiranga;fuel;B;Rua General Eurico Gaspar Dutra;;-27.5873991;-48.5805374;to verify
+way/1427209986;Nine;fuel;B;Rodovia José Carlos Daux;;-27.4730641;-48.4721177;to verify
+way/335215348;Novo Tempo;fuel;B;Avenida Marinheiro Max Schramm;;-27.5766298;-48.5941125;to verify
+way/215433580;Posto 4 Ilhas;fuel;B;Avenida Engenheiro Max de Souza;Coqueiros;-27.6048836;-48.5773472;to verify
+way/172235917;Posto 5 Estrelas;fuel;B;Rua Deputado Antônio Edu Vieira;;-27.6108273;-48.5246987;to verify
+way/1419222142;Posto Alto dos Ingleses;fuel;B;Rodovia João Gualberto Soares;;-27.4555086;-48.4053483;to verify
+way/140514878;Posto Angeloni;fuel;B;Rua Lauro Linhares;Trindade;-27.5879982;-48.5239419;to verify
+way/211387330;Posto Angeloni;fuel;B;Avenida Governador Irineu Bornhausen;Agronômica;-27.574582;-48.5280203;to verify
+way/403925293;Posto Angeloni;fuel;B;Avenida Governador Ivo Silveira;Capoeiras;-27.6003496;-48.6019046;to verify
+way/219910276;Posto Atacadão;fuel;B;;;-27.5961025;-48.579268;to verify
+way/131488024;Posto Avenida;fuel;B;Rua Delminda Silveira;;-27.5756481;-48.5302631;to verify
+way/1431602357;Posto Avião;fuel;B;Avenida Deputado Diomício Freitas;;-27.6639399;-48.536362;to verify
+way/403100397;Posto Brasol;fuel;B;Avenida Governador Ivo Silveira;;-27.59964;-48.592732;to verify
+node/3818150051;Posto Camarão;fuel;B;;;-27.6330444;-48.5234722;to verify
+way/453397481;Posto Canas Jurê;fuel;B;Rodovia Tertuliano Brito Xavier;;-27.4349896;-48.46658;to verify
+way/942231761;Posto Carioni;fuel;B;Rua Delminda Silveira;;-27.57689;-48.5279584;to verify
+way/1429133787;Posto Colonial Beira Mar;fuel;B;Avenida Mauro Ramos;;-27.5839527;-48.5444097;to verify
+way/448934020;Posto Coqueiros;fuel;B;Avenida Engenheiro Max de Souza;;-27.6078715;-48.5781985;to verify
+way/172740276;Posto Galo;fuel;B;Avenida Afonso Delambert Neto;;-27.6030091;-48.4720362;to verify
+way/219966793;Posto Galo;fuel;B;Rua Almirante Lamego;;-27.5892077;-48.5575314;to verify
+way/229233684;Posto Galo;fuel;B;Rua Manoel Severino de Oliveira;;-27.6051111;-48.46664;to verify
+way/382247277;Posto Galo;fuel;B;;;-27.6096418;-48.5385839;to verify
+way/447694233;Posto Golden;fuel;B;Rodovia Jornalista Maurício Sirotsky Sobrinho;;-27.4476829;-48.4878686;to verify
+way/222465085;Posto Ilha Bela;fuel;B;Rodovia Admar Gonzaga;;-27.5782424;-48.5103978;to verify
+way/310613819;Posto Mahalo;fuel;B;Rodovia José Carlos Daux;;-27.450646;-48.4579279;to verify
+way/157339321;Posto Maria Rita;fuel;B;Rodovia José Carlos Daux;;-27.538029;-48.5076099;to verify
+way/310614530;Posto Marilu;fuel;B;Rodovia Armando Calil Bulos;;-27.4379035;-48.3998594;to verify
+way/403100398;Posto Marquinho;fuel;B;Avenida Patrício Caldeira de Andrade;Capoeiras;-27.6010622;-48.5937003;to verify
+way/220047783;Posto Mauro Ramos;fuel;B;;;-27.5918434;-48.5435233;to verify
+way/220802535;Posto Parque São Jorge;fuel;B;;;-27.5902409;-48.4940333;to verify
+way/1424908403;Posto Patrol Ingleses;fuel;B;Rodovia Armando Calil Bulos;;-27.4361837;-48.3945274;to verify
+way/1421647476;Posto Rio Vermelho;fuel;B;Rodovia João Gualberto Soares;Rio Vermelho;-27.4771444;-48.4181156;to verify
+way/225087249;Posto Rita Maria;fuel;B;Avenida Paulo Fontes;;-27.5957364;-48.5580856;to verify
+way/310613817;Posto Rota do Mar;fuel;B;Rodovia José Carlos Daux;;-27.4457351;-48.4571998;to verify
+way/229083583;Posto Sulcar;fuel;B;Rua Deputado Antônio Edu Vieira;;-27.6065318;-48.5185962;to verify
+way/862158263;Posto Sulcar;fuel;B;Rodovia Armando Calil Bulos;;-27.4379196;-48.410506;to verify
+way/263341134;Posto Vila Rica;fuel;B;;;-27.5979099;-48.5444682;to verify
+way/659430237;Posto da Ilha;fuel;B;Rodovia Francisco Magno Vieira;;-27.6855898;-48.509845;to verify
+way/403099101;Posto da Ilha - Rede Raio;fuel;B;Avenida Hercílio Luz;;-27.5968122;-48.5473211;to verify
+way/1531744133;Posto do Gusta;fuel;B;Avenida Luiz Boiteux Piazza;Ponta das Canas;-27.4012382;-48.4270032;to verify
+way/1431615271;Posto Ônix;fuel;B;Avenida Deputado Diomício Freitas;Carianos;-27.6633799;-48.5417617;to verify
+way/162161927;Postos Galo;fuel;B;Rua João Pio Duarte Silva;;-27.6007796;-48.5000043;to verify
+way/220408454;Postos Galo;fuel;B;Rodovia José Carlos Daux;;-27.5178461;-48.5143686;to verify
+way/565849166;Postos Galo;fuel;B;Avenida Luiz Boiteux Piazza;;-27.4216056;-48.4347426;to verify
+way/661906037;Postos Galo;fuel;B;Rodovia Francisco Magno Vieira;;-27.6606086;-48.5014525;to verify
+way/662142452;Postos Galo;fuel;B;Rodovia Doutor Antônio Luiz Moura Gonzaga;Rio Tavares;-27.6520119;-48.4786584;to verify
+way/1433472562;Postos Galo;fuel;B;Rodovia Jornalista Manoel de Menezes;;-27.5864141;-48.4367256;to verify
+way/221176334;Postos Máximo;fuel;B;Rodovia Virgílio Várzea;Monte Verde;-27.5555222;-48.4978717;to verify
+way/219762559;Real Auto Posto;fuel;B;Avenida Madre Benvenuta;;-27.5885934;-48.5075187;to verify
+way/451482117;Rede Primos;fuel;B;Rodovia Francisco Magno Vieira;;-27.7050033;-48.5084023;to verify
+way/220409590;Shell;fuel;B;Rodovia José Carlos Daux;;-27.5437785;-48.5025976;to verify
+way/294514279;Shell;fuel;B;Rua Coronel Pedro Demoro;;-27.5825303;-48.5846001;to verify
+way/332902864;Shell;fuel;B;Avenida Patrício Caldeira de Andrade;;-27.6071156;-48.5926951;to verify
+way/445666330;Shell;fuel;B;;;-27.6024982;-48.5903305;to verify
+way/1418957063;Shell;fuel;B;Rodovia Francisco Magno Vieira;;-27.6522424;-48.5166657;to verify
+node/13239140362;2M Supermercado;supermarket;B;Rua Luiz Carlos Prestes;;-27.5885357;-48.5996753;to verify
+way/1424245430;Armazem Mercado Express;supermarket;B;Avenida Afonso Delambert Neto;;-27.6046327;-48.4690595;to verify
+node/5261372340;Açoriano;supermarket;B;;;-27.6103431;-48.5234151;to verify
+node/2950121416;Campeche;supermarket;B;;;-27.6727595;-48.5067057;to verify
+node/1695509105;Colina;supermarket;B;;;-27.4362802;-48.3925106;to verify
+way/273805293;Da Economia;supermarket;B;Rodovia João Gualberto Soares;;-27.4701222;-48.4142691;to verify
+way/319258521;Da Economia;supermarket;B;Rua Dário Manoel Cardoso;;-27.4437445;-48.3976995;to verify
+way/173875358;Dezimas;supermarket;B;Avenida Campeche;;-27.6703236;-48.4821347;to verify
+way/265345461;Dimarcos;supermarket;B;;;-27.7607252;-48.5720137;to verify
+node/12195307510;Dimarcos;supermarket;B;;;-27.7001997;-48.5506358;to verify
+way/198243782;Dimarcos Supermercado;supermarket;B;Rodovia Baldicero Filomeno;;-27.7038763;-48.5295418;to verify
+way/1441509089;Floripa Express;supermarket;B;Rua Dário Manoel Cardoso;;-27.4483967;-48.3973773;to verify
+node/13454094908;Hortifruti;supermarket;B;;;-27.4728087;-48.4172866;to verify
+node/4660390911;Jardim;supermarket;B;;;-27.4284906;-48.4695904;to verify
+way/132666486;Jotas Mercado;supermarket;B;;;-27.6873983;-48.4891201;to verify
+way/153267610;Litoral Supermercados;supermarket;B;;;-27.6044187;-48.4638593;to verify
+node/6462747998;Loja do Guia Vegano;supermarket;B;Rua Dom Jaime Câmara;;-27.5924877;-48.5501199;to verify
+node/4597228595;Manos;supermarket;B;;;-27.43611;-48.3920116;to verify
+way/326264213;Mercado Aeroporto;supermarket;B;;;-27.6634492;-48.5408352;to verify
+way/1434655209;Mercado Capivari;supermarket;B;Estrada Intendente Antônio Damasco;;-27.51096;-48.4862148;to verify
+way/1421876593;Mercado Coelho;supermarket;B;Rodovia Virgílio Várzea;;-27.5435294;-48.5008044;to verify
+node/13961036604;Mercado Compre Fácil;supermarket;B;Estrada Jornalista Jaime de Arruda Ramos;;-27.3969612;-48.4242917;to verify
+node/11081840231;Mercado Dega;supermarket;B;Rua José Correia (Juca);;-27.6874287;-48.5546012;to verify
+node/13239215066;Mercado Fernandes;supermarket;B;Rua Professor Egídio Ferreira;;-27.5922514;-48.6021297;to verify
+way/286413036;Mercado Rafaela;supermarket;B;Estrada Intendente Antônio Damasco;Ratones;-27.5050151;-48.4899812;to verify
+node/14027061501;Mercado Sempre Mais;supermarket;B;Rua José Correia - Juca;Tapera da Base;-27.6900341;-48.5554564;to verify
+node/3158809837;Mercado Super Norte;supermarket;B;;;-27.4543925;-48.4513708;to verify
+way/1532382925;Mercado do Ladinho;supermarket;B;Estrada Cristóvão Machado de Campos;;-27.4786614;-48.4436124;to verify
+node/13962869845;Mercado dos Amigos;supermarket;B;Rua Antônio Heil (Neco);;-27.4298882;-48.4498415;to verify
+node/13197987367;Mercado dos Açores;supermarket;B;;;-27.7827241;-48.5270165;to verify
+node/13226653519;Mercado e Açougue do Piá;supermarket;B;Rua Dário Manoel Cardoso;;-27.4482274;-48.3972324;to verify
+way/1425675294;Mercados Baratíssimo;supermarket;B;Rua Duque de Caxias;Saco dos Limões;-27.6058233;-48.5373019;to verify
+way/171893887;Mercator;supermarket;B;;;-27.7856162;-48.532151;to verify
+way/270679709;OK Supermercados;supermarket;B;Rua Waldemar Ouriques;Capoeiras;-27.5965054;-48.5938992;to verify
+node/4384211790;Poko Preço;supermarket;B;Rua Madre Maria Villac;;-27.4289077;-48.4618864;to verify
+way/271754442;RP Supermercados;supermarket;B;Rua Abelardo Otacílio Gomes;;-27.7812012;-48.5074718;to verify
+way/129811721;Rodrigues;supermarket;B;Rodovia Francisco Magno Vieira;;-27.6592914;-48.5043774;to verify
+node/7160456885;Shopping Ingleses;supermarket;B;;;-27.4361741;-48.3921219;to verify
+node/4379994192;Super Beto;supermarket;B;;;-27.4344547;-48.3939956;to verify
+way/238264339;Super MM;supermarket;B;;;-27.4528121;-48.4090992;to verify
+way/1441509087;Super Mercado Minibox;supermarket;B;Rua Dário Manoel Cardoso;;-27.4490015;-48.3969279;to verify
+way/1532459782;Super Norte;supermarket;B;Rua Cândido Pereira dos Anjos;;-27.4816278;-48.4110491;to verify
+node/13958293149;Supermercado 5 Meninas;supermarket;B;;;-27.466672;-48.4657859;to verify
+way/153268910;Supermercado Chico;supermarket;B;;;-27.6046942;-48.4646351;to verify
+way/238264340;Supermercado Colina;supermarket;B;Rodovia João Gualberto Soares;;-27.4528558;-48.4049222;to verify
+way/326264215;Supermercado Costa;supermarket;B;Avenida Deputado Diomício Freitas;;-27.6636796;-48.5383524;to verify
+way/261459643;Supermercado Fênix;supermarket;B;Avenida Luiz Boiteux Piazza;;-27.4177378;-48.4287765;to verify
+node/4379986294;Supermercado Gaivotas;supermarket;B;;;-27.429256;-48.3981053;to verify
+way/460637276;Supermercado Magia;supermarket;B;;;-27.4297216;-48.457837;to verify
+way/172026038;Supermercado Nunes;supermarket;B;Rodovia Francisco Thomaz dos Santos;;-27.7513157;-48.5097114;to verify
+node/3265963536;Supermercado Oliveira;supermarket;B;Avenida Luiz Boiteux Piazza;;-27.3938559;-48.4329596;to verify
+node/5108005023;Supermercado Oliveira;supermarket;B;;;-27.5755342;-48.4291275;to verify
+way/552304589;Supermercado Pai e Filho;supermarket;B;;;-27.4391033;-48.3889766;to verify
+way/1427192998;Supermercado Red Park;supermarket;B;Rua Cândido Pereira dos Anjos;;-27.474997;-48.4109216;to verify
+node/4801744122;Supermercado Retiro;supermarket;B;;;-27.6094159;-48.4416423;to verify
+node/3546929017;Supermercado Santo Antônio;supermarket;B;Rua Cônego Serpa;;-27.5076694;-48.5188952;to verify
+node/10268728135;Supermercado Sol e Mar;supermarket;B;;;-27.4317651;-48.3960488;to verify
+way/560758920;Supermercado Sonic;supermarket;B;Rodovia Virgílio Várzea;Saco Grande;-27.5492132;-48.4963085;to verify
+way/272805015;Supermercado Super Vovó;supermarket;B;Avenida Antônio Borges dos Santos;;-27.7506174;-48.5066042;to verify
+way/133849002;Supermercado Tropical Sul;supermarket;B;Avenida Jorge Lacerda;;-27.6451144;-48.5215893;to verify
+way/72944852;Supermercado É de Casa;supermarket;B;Rodovia Admar Gonzaga;;-27.5858046;-48.4997812;to verify
+way/294514278;Supermercado É de Casa;supermarket;B;Rua Vereador Batista Pereira;Balneário;-27.5806984;-48.5859324;to verify
+node/4379983493;Supermercados Beto;supermarket;B;;;-27.4234282;-48.4018687;to verify
+way/1532459784;São Domingos;supermarket;B;Rua Cândido Pereira dos Anjos;;-27.4853693;-48.4108358;to verify
+node/2112726183;(unnamed);bakery;C;;;-27.5783513;-48.5105659;to verify
+node/7154972669;(unnamed);bakery;C;;;-27.4235844;-48.4367386;to verify
+node/11116197885;(unnamed);bakery;C;;;-27.6524897;-48.4788186;to verify
+node/13481582399;(unnamed);bakery;C;;;-27.4809273;-48.4115611;to verify
+way/310613820;(unnamed);convenience;C;;;-27.4507699;-48.4579263;to verify
+way/513636239;(unnamed);convenience;C;;;-27.4343226;-48.4794688;to verify
+way/519318459;(unnamed);convenience;C;;;-27.6050153;-48.5773474;to verify
+way/1540159940;(unnamed);convenience;C;;;-27.4232951;-48.4019857;to verify
+node/1751611970;(unnamed);convenience;C;;;-27.4475802;-48.4282853;to verify
+node/6444212406;(unnamed);convenience;C;;;-27.6152917;-48.445908;to verify
+node/6444212413;(unnamed);convenience;C;;;-27.6104328;-48.4417892;to verify
+node/9403976811;(unnamed);convenience;C;;;-27.5849173;-48.4316102;to verify
+node/10946842205;(unnamed);convenience;C;;;-27.6134951;-48.5456851;to verify
+node/11116150595;(unnamed);convenience;C;;;-27.6406133;-48.4748433;to verify
+node/11116182505;(unnamed);convenience;C;;;-27.6492966;-48.4779918;to verify
+node/11116182506;(unnamed);convenience;C;;;-27.6466951;-48.478605;to verify
+node/11116182508;(unnamed);convenience;C;;;-27.6325143;-48.4720455;to verify
+node/11116197878;(unnamed);convenience;C;;;-27.6513138;-48.4790337;to verify
+node/13158727818;(unnamed);convenience;C;;;-27.6521312;-48.4785645;to verify
+node/13447204264;(unnamed);convenience;C;;;-27.4488435;-48.5347054;to verify
+way/131545718;(unnamed);fuel;C;;;-27.6496445;-48.5188733;to verify
+way/219511373;(unnamed);fuel;C;Rodovia Armando Calil Bulos;;-27.4477879;-48.4315031;to verify
+way/314668532;(unnamed);fuel;C;;;-27.6009455;-48.5136648;to verify
+way/364164877;(unnamed);fuel;C;;;-27.5903961;-48.5461425;to verify
+way/519321290;(unnamed);fuel;C;;;-27.6044429;-48.5764077;to verify
+way/1432432927;(unnamed);fuel;C;Rodovia Doutor Antônio Luiz Moura Gonzaga;;-27.6561399;-48.4840932;to verify
+node/1440307299;(unnamed);fuel;C;Avenida Pequeno Príncipe;;-27.6805157;-48.4946083;to verify
+way/381675378;Posto Capoeiras;fuel;C;;;-27.5942511;-48.6009862;to verify
+way/654262412;Posto Capoeiras;fuel;C;Rua Araci Vaz Callado;;-27.5902643;-48.5924393;to verify
+way/265515795;Posto Cavalheiro;fuel;C;Rodovia Baldicero Filomeno;;-27.7007643;-48.5514627;to verify
+way/247525222;Posto Guerreiro;fuel;C;Avenida das Nações;;-27.433156;-48.4583588;to verify
+way/287571732;Posto MaxSul;fuel;C;Avenida Marinheiro Max Schramm;;-27.5795884;-48.5881068;to verify
+way/215500904;Posto Mega;fuel;C;;;-27.4960431;-48.5064211;to verify
+way/639360800;Posto Nienkötter;fuel;C;;;-27.5999959;-48.5847723;to verify
+way/171774467;Posto Petrolima;fuel;C;Rodovia Francisco Magno Vieira;;-27.6958357;-48.5112673;to verify
+way/321307562;Posto Petronas;fuel;C;Rua General Eurico Gaspar Dutra;;-27.590268;-48.5778145;to verify
+way/552304588;Posto Raio de Sol;fuel;C;;;-27.4396107;-48.3882071;to verify
+way/221263727;Posto SC;fuel;C;Rua Silva Jardim;;-27.6014917;-48.5458439;to verify
+way/1426884610;Posto Santanna;fuel;C;Rodovia João Gualberto Soares;;-27.4964129;-48.4196313;to verify
+way/210732733;Posto Shell;fuel;C;Avenida das Raias;;-27.4466279;-48.5022003;to verify
+way/1449254941;Postos Máximo;fuel;C;Rodovia João Gualberto Soares;;-27.450495;-48.4040483;to verify
+way/294514280;WDCom;fuel;C;Avenida Marinheiro Max Schramm;;-27.5807768;-48.5863224;to verify
+way/1274485681;WDCom;fuel;C;Rua Professor Egídio Ferreira;;-27.5857039;-48.6033623;to verify
+way/1412513677;(unnamed);kiosk;C;;;-27.6653529;-48.4751693;to verify
+way/1412513678;(unnamed);kiosk;C;;;-27.6678662;-48.4761831;to verify
+way/1412513679;(unnamed);kiosk;C;;;-27.6695461;-48.4769209;to verify
+way/1412513680;(unnamed);kiosk;C;;;-27.6660619;-48.4755673;to verify
+way/1412513681;(unnamed);kiosk;C;;;-27.6664522;-48.4756568;to verify
+node/1492870598;(unnamed);kiosk;C;;;-27.5870097;-48.5524364;to verify
+node/1492870663;(unnamed);kiosk;C;;;-27.5773175;-48.5273844;to verify
+node/9443176701;(unnamed);kiosk;C;;;-27.5720046;-48.427723;to verify
+node/1833401937;Casa Amarelinha;kiosk;C;;;-27.5194913;-48.5144811;to verify
+node/5105818922;Quiosque Silva;kiosk;C;;;-27.5754606;-48.4230718;to verify
+way/479795646;Quiosque do Badejo;kiosk;C;Avenida Campeche;;-27.6873711;-48.4821412;to verify
+node/6190681486;(unnamed);supermarket;C;;;-27.6871237;-48.4839119;to verify
+node/11116182509;(unnamed);supermarket;C;;;-27.6324819;-48.4721654;to verify
+node/11116182511;(unnamed);supermarket;C;;;-27.6321928;-48.4724815;to verify
